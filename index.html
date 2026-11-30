@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cario Car | Location de voitures à Casablanca</title>
+<meta name="description" content="Cario Car — location de voitures premium à Casablanca. Flotte noire et or, livraison à l'aéroport Mohammed V, à l'hôtel ou à votre adresse. Réservation directe sur WhatsApp.">
+<meta name="theme-color" content="#070707">
+<meta property="og:title" content="Cario Car | Location de voitures à Casablanca">
+<meta property="og:description" content="Cario Car — location de voitures premium à Casablanca. Flotte noire et or, livraison à l'aéroport Mohammed V, à l'hôtel ou à votre adresse. Réservation directe sur WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/cario-car-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        brand: {"50": "#f3f3f3", "100": "#e6e6e6", "200": "#bfbfbf", "300": "#939393", "400": "#585858", "500": "#0a0a0a", "600": "#090909", "700": "#070707", "800": "#060606", "900": "#040404", "950": "#030303"},
+        accent: {"50": "#fcfaf4", "100": "#faf6e9", "200": "#f1e7c7", "300": "#e7d6a0", "400": "#dac06c", "500": "#c9a227", "600": "#ad8b22", "700": "#91751c", "800": "#755e17", "900": "#5a4912", "950": "#3c310c"}
+      },
+      fontFamily: {
+        display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif']
+      },
+      boxShadow: {
+        soft: '0 10px 40px -12px rgba(15, 23, 42, 0.18)',
+        glow: '0 18px 60px -18px rgba(15, 23, 42, 0.45)'
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+  ::selection { background: #c9a227; color: #fff; }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s cubic-bezier(.22,1,.36,1), transform .7s cubic-bezier(.22,1,.36,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  .grid-pattern {
+    background-image: linear-gradient(rgba(148,163,184,.12) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(148,163,184,.12) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  .card-img { transition: transform .6s cubic-bezier(.22,1,.36,1); }
+  .group:hover .card-img { transform: scale(1.06); }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-800 antialiased">
+
+<!-- ===== HEADER ===== -->
+<header id="header" class="sticky top-0 z-50 bg-white/90 backdrop-blur transition">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+    <a href="#" class="flex items-center gap-2.5">
+      <span class="inline-flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl bg-brand-600 text-white"><img src="images/cario-car-mark.png" alt="Cario Car" class="h-full w-full object-cover"></span>
+      <span class="leading-tight">
+        <span class="block font-display text-base font-extrabold text-slate-900">Cario Car</span>
+        <span id="hdrSub" class="block text-[11px] font-medium uppercase tracking-wider text-brand-600">Location de voitures</span>
+      </span>
+    </a>
+
+    <nav class="hidden items-center gap-7 lg:flex">
+      <a href="#flotte" id="navFlotte" class="text-sm font-medium text-slate-600 transition hover:text-brand-600">Flotte</a>
+      <a href="#calculateur" id="navCalc" class="text-sm font-medium text-slate-600 transition hover:text-brand-600">Calculateur</a>
+      <a href="#etapes" id="navEtapes" class="text-sm font-medium text-slate-600 transition hover:text-brand-600">Comment ça marche</a>
+      <a href="#avantages" id="navAvantages" class="text-sm font-medium text-slate-600 transition hover:text-brand-600">Avantages</a>
+      <a href="#faq" id="navFaq" class="text-sm font-medium text-slate-600 transition hover:text-brand-600">FAQ</a>
+      <a href="#contact" id="navContact" class="text-sm font-medium text-slate-600 transition hover:text-brand-600">Contact</a>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <div class="inline-flex items-center rounded-xl border border-slate-200 bg-slate-50 p-0.5 text-xs font-bold" role="group" aria-label="Language">
+        <button type="button" data-lang="fr" class="lang-btn rounded-lg bg-brand-600 px-2.5 py-1 text-white transition">FR</button>
+        <button type="button" data-lang="en" class="lang-btn rounded-lg px-2.5 py-1 text-slate-600 transition hover:text-slate-900">EN</button>
+        <button type="button" data-lang="ar" class="lang-btn rounded-lg px-2.5 py-1 text-slate-600 transition hover:text-slate-900">عربي</button>
+      </div>
+      <a href="https://wa.me/212708008500?text=Bonjour%20Cario%20Car%2C%20je%20souhaite%20avoir%20plus%20d%27informations%20sur%20vos%20voitures%20de%20location." target="_blank" rel="noopener" class="hidden items-center gap-2 rounded-xl bg-[#25D366] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#1eb857] sm:inline-flex">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 004.84 1.24h.01c5.5 0 9.96-4.46 9.96-9.96A9.9 9.9 0 0022 6.98C22 2.99 17.53 2 12.04 2zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.54.05-1.04.09-1.76-.11-.4-.13-.94-.3-1.62-.59-2.86-1.23-4.72-4.1-4.86-4.29-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.59.8 2.03.87 2.18.07.14.12.31.02.5-.1.19-.15.31-.29.47-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.16.28.73 1.2 1.56 1.95 1.07.96 1.98 1.25 2.26 1.39.28.14.44.12.6-.07.17-.19.69-.8.87-1.08.17-.28.35-.23.59-.14.24.09 1.5.71 1.76.84.26.12.43.19.5.29.07.11.07.63-.17 1.31z"/></svg> WhatsApp
+      </a>
+      <button id="navToggle" type="button" aria-label="Menu" aria-expanded="false" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 text-slate-700 transition hover:bg-slate-50 lg:hidden">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="navMenu" class="hidden border-t border-slate-100 bg-white px-4 pb-4 pt-2 lg:hidden">
+    <nav class="flex flex-col gap-1">
+      <a href="#flotte" id="mNavFlotte" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50">Flotte</a>
+      <a href="#calculateur" id="mNavCalc" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50">Calculateur</a>
+      <a href="#etapes" id="mNavEtapes" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50">Comment ça marche</a>
+      <a href="#avantages" id="mNavAvantages" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50">Avantages</a>
+      <a href="#faq" id="mNavFaq" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50">FAQ</a>
+      <a href="#contact" id="mNavContact" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50">Contact</a>
+    </nav>
+    <a href="https://wa.me/212708008500?text=Bonjour%20Cario%20Car%2C%20je%20souhaite%20avoir%20plus%20d%27informations%20sur%20vos%20voitures%20de%20location." target="_blank" rel="noopener" id="mNavWa" class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-3 text-sm font-bold text-white">
+      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 004.84 1.24h.01c5.5 0 9.96-4.46 9.96-9.96A9.9 9.9 0 0022 6.98C22 2.99 17.53 2 12.04 2zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.54.05-1.04.09-1.76-.11-.4-.13-.94-.3-1.62-.59-2.86-1.23-4.72-4.1-4.86-4.29-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.59.8 2.03.87 2.18.07.14.12.31.02.5-.1.19-.15.31-.29.47-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.16.28.73 1.2 1.56 1.95 1.07.96 1.98 1.25 2.26 1.39.28.14.44.12.6-.07.17-.19.69-.8.87-1.08.17-.28.35-.23.59-.14.24.09 1.5.71 1.76.84.26.12.43.19.5.29.07.11.07.63-.17 1.31z"/></svg> <span>Réserver sur WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="relative overflow-hidden bg-slate-950">
+  <div class="absolute inset-0 bg-gradient-to-br from-slate-950/92 via-slate-950/72 to-brand-950/80"></div>
+  <div class="absolute inset-0 grid-pattern opacity-40"></div>
+  <div class="pointer-events-none absolute -right-48 -top-48 h-[38rem] w-[38rem] rounded-full" style="background:radial-gradient(circle at center, rgba(201,162,39,0.30) 0%, rgba(201,162,39,0) 68%)"></div>
+  <div class="pointer-events-none absolute -bottom-56 -left-40 h-[42rem] w-[42rem] rounded-full" style="background:radial-gradient(circle at center, rgba(88,88,88,0.32) 0%, rgba(88,88,88,0) 70%)"></div>
+
+  <div class="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-32">
+    <div class="grid items-center gap-12 lg:grid-cols-2">
+      <div class="max-w-2xl">
+        <span class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold text-white ring-1 ring-white/20 backdrop-blur">
+          <span class="h-1.5 w-1.5 rounded-full bg-accent-400"></span> <span id="heroBadge">Location de voitures à Casablanca</span>
+        </span>
+        <h1 id="heroTitle" class="mt-6 font-display text-4xl font-extrabold leading-[1.08] text-white sm:text-5xl lg:text-6xl">
+          Location de voitures haut de gamme à Casablanca
+        </h1>
+        <p id="heroDesc" class="mt-5 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">Cario Car, c'est la location de voiture sans compromis : une flotte sélectionnée — citadines, SUV et berlines premium — entretenue avec soin, disponible 7j/7 à Casablanca. Vous choisissez, nous livrons : à l'aéroport Mohammed V, à votre hôtel ou devant votre porte.</p>
+
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <a href="#calculateur" id="heroPrimaryBtn" class="inline-flex items-center justify-center gap-2 rounded-xl bg-accent-500 px-6 py-4 text-base font-bold text-slate-950 shadow-lg shadow-black/20 transition hover:bg-accent-400 hover:-translate-y-0.5">
+            <span id="heroPrimaryTxt">Configurer ma réservation</span> <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-7l7 7-7 7"/></svg>
+          </a>
+          <a href="#flotte" id="heroSecondaryBtn" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/5 px-6 py-4 text-base font-semibold text-white backdrop-blur transition hover:bg-white/15">
+            <span id="heroSecondaryTxt">Voir la flotte</span>
+          </a>
+        </div>
+
+        <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold text-white ring-1 ring-white/20 backdrop-blur"><span id="heroFromLbl">À partir de</span> <span class="font-extrabold text-accent-400">300 MAD/jour</span></div>
+          <span class="inline-flex items-center gap-2 text-sm text-white/70"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7.5 3v5.4c0 4.4-3.1 8.3-7.5 9.6-4.4-1.3-7.5-5.2-7.5-9.6V6L12 3z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.2l2.1 2.1L15.5 10"/></svg> <span id="heroPill1">Assurance incluse</span></span>
+          <span class="inline-flex items-center gap-2 text-sm text-white/70"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3.2 1.9"/></svg> <span id="heroPill2">Livraison en 30 min</span></span>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="rounded-3xl bg-white p-6 shadow-glow sm:p-8">
+          <img src="images/peugeot-208.jpg" alt="Peugeot 208" class="h-full w-full rounded-2xl object-contain">
+        </div>
+        <div class="absolute -bottom-5 -left-4 rounded-2xl bg-slate-950/85 px-5 py-3 text-white shadow-soft backdrop-blur">
+          <p id="heroCardFrom" class="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/55">À partir de</p>
+          <p class="font-display text-xl font-extrabold text-accent-400">300 MAD/jour</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="relative border-t border-white/10 bg-slate-950/40 backdrop-blur">
+    <div class="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 py-8 sm:px-6 lg:grid-cols-4 lg:px-8">
+      <div class="text-center"><p class="font-display text-2xl font-extrabold text-white sm:text-3xl">94+</p><p id="stat1" class="mt-1 text-xs uppercase tracking-wider text-white/60">véhicules en moyenne</p></div>
+      <div class="text-center"><p class="font-display text-2xl font-extrabold text-white sm:text-3xl">7j/7</p><p id="stat2" class="mt-1 text-xs uppercase tracking-wider text-white/60">disponibilité &amp; livraison</p></div>
+      <div class="text-center"><p class="font-display text-2xl font-extrabold text-white sm:text-3xl">0 MAD</p><p id="stat3" class="mt-1 text-xs uppercase tracking-wider text-white/60">frais cachés</p></div>
+      <div class="text-center"><p class="font-display text-2xl font-extrabold text-white sm:text-3xl">24/7</p><p id="stat4" class="mt-1 text-xs uppercase tracking-wider text-white/60">assistance WhatsApp</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FLOTTE ===== -->
+<section id="flotte" class="bg-slate-50 py-16 sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="reveal mx-auto max-w-2xl text-center">
+      <span id="fleetEyebrow" class="text-xs font-bold uppercase tracking-[0.2em] text-accent-600">Notre flotte</span>
+      <h2 id="fleetTitle" class="mt-3 font-display text-3xl font-extrabold text-slate-900 sm:text-4xl">Choisissez la voiture de votre voyage</h2>
+      <p id="fleetSub" class="mt-4 text-slate-600">Des véhicules propres, climatisés et prêts à partir. Cliquez sur une voiture pour configurer vos dates, options et livraison.</p>
+    </div>
+
+    <div class="no-scrollbar mt-10 flex gap-2 overflow-x-auto pb-2">
+      <button type="button" data-filter="all" id="fltAll" class="shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition bg-brand-600 text-white shadow">Tous</button>
+      <button type="button" data-filter="Citadine" id="fltCitadine" class="shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition bg-white text-slate-600 hover:bg-slate-100">Citadine</button>
+      <button type="button" data-filter="Sportive" id="fltSportive" class="shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition bg-white text-slate-600 hover:bg-slate-100">Sportive</button>
+      <button type="button" data-filter="SUV Premium" id="fltSuvPrem" class="shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition bg-white text-slate-600 hover:bg-slate-100">SUV Premium</button>
+      <button type="button" data-filter="SUV" id="fltSuv" class="shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition bg-white text-slate-600 hover:bg-slate-100">SUV</button>
+      <button type="button" data-filter="Berline Premium" id="fltBerline" class="shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition bg-white text-slate-600 hover:bg-slate-100">Berline Premium</button>
+    </div>
+
+    <div id="fleetGrid" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Peugeot 208 -->
+      <article class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-cat="Citadine" data-car-idx="0">
+        <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+          <img src="images/peugeot-208.jpg" alt="Peugeot 208" loading="lazy" class="card-img h-full w-full object-cover">
+          <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2">
+            <span class="rounded-xl bg-slate-950/85 px-3 py-1.5 text-white shadow-lg backdrop-blur"><span class="text-lg font-extrabold leading-none">350</span><span class="ml-1 text-[11px] font-medium uppercase tracking-wide opacity-75">MAD/jour</span></span>
+            <span class="rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-slate-700 shadow">Citadine</span>
+          </div>
+        </div>
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="font-display text-lg font-bold text-slate-900">Peugeot 208</h3>
+          <ul class="mt-4 grid grid-cols-2 gap-y-2 gap-x-3 text-sm">
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 19a6 6 0 0112 0M16 11.2a3 3 0 100-6M17 19a5.6 5.6 0 00-2-4.3"/></svg><span>5 places</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path stroke-linecap="round" d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10l1.4 1.4M18.4 5.6L17 7m-10 10l-1.4 1.4"/></svg><span>Manuelle</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg><span>Clim.</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l1.6-4.6A2 2 0 018.5 7h7a2 2 0 011.9 1.4L19 13m-14 0h14a1 1 0 011 1v4h-2.5v-1.5h-11V18H4v-4a1 1 0 011-1z"/><circle cx="7.5" cy="16" r="1.2"/><circle cx="16.5" cy="16" r="1.2"/></svg><span>5 portes</span></li>
+          </ul>
+          <div class="mt-auto pt-5 space-y-2">
+            <button type="button" data-book-car="0" class="book-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-brand-800 focus:outline-none focus:ring-4 focus:ring-accent-500/30">
+              <span>Choisir ce véhicule</span>
+            </button>
+            <a href="tel:+212708008500" class="call-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-200 hover:text-slate-800">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 4.5h4l2 5-2.5 1.5a12 12 0 005 5L14.5 13l5 2v4a1.5 1.5 0 01-1.6 1.5C10.9 19.8 4.2 13.1 3 5.1A1.5 1.5 0 014.5 3.5z"/></svg> <span>Appeler l'agence</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- VW Golf R -->
+      <article class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-cat="Sportive" data-car-idx="1">
+        <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+          <img src="images/vw-golf-r.jpg" alt="VW Golf R" loading="lazy" class="card-img h-full w-full object-cover">
+          <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2">
+            <span class="rounded-xl bg-slate-950/85 px-3 py-1.5 text-white shadow-lg backdrop-blur"><span class="text-lg font-extrabold leading-none">700</span><span class="ml-1 text-[11px] font-medium uppercase tracking-wide opacity-75">MAD/jour</span></span>
+            <span class="rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-slate-700 shadow">Sportive</span>
+          </div>
+        </div>
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="font-display text-lg font-bold text-slate-900">VW Golf R</h3>
+          <ul class="mt-4 grid grid-cols-2 gap-y-2 gap-x-3 text-sm">
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 19a6 6 0 0112 0M16 11.2a3 3 0 100-6M17 19a5.6 5.6 0 00-2-4.3"/></svg><span>5 places</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path stroke-linecap="round" d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10l1.4 1.4M18.4 5.6L17 7m-10 10l-1.4 1.4"/></svg><span>Automatique</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg><span>Clim.</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l1.6-4.6A2 2 0 018.5 7h7a2 2 0 011.9 1.4L19 13m-14 0h14a1 1 0 011 1v4h-2.5v-1.5h-11V18H4v-4a1 1 0 011-1z"/><circle cx="7.5" cy="16" r="1.2"/><circle cx="16.5" cy="16" r="1.2"/></svg><span>5 portes</span></li>
+          </ul>
+          <div class="mt-auto pt-5 space-y-2">
+            <button type="button" data-book-car="1" class="book-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-brand-800 focus:outline-none focus:ring-4 focus:ring-accent-500/30">
+              <span>Choisir ce véhicule</span>
+            </button>
+            <a href="tel:+212708008500" class="call-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-200 hover:text-slate-800">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 4.5h4l2 5-2.5 1.5a12 12 0 005 5L14.5 13l5 2v4a1.5 1.5 0 01-1.6 1.5C10.9 19.8 4.2 13.1 3 5.1A1.5 1.5 0 014.5 3.5z"/></svg> <span>Appeler l'agence</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- VW Touareg -->
+      <article class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-cat="SUV Premium" data-car-idx="2">
+        <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+          <img src="images/vw-touareg.jpg" alt="VW Touareg" loading="lazy" class="card-img h-full w-full object-cover">
+          <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2">
+            <span class="rounded-xl bg-slate-950/85 px-3 py-1.5 text-white shadow-lg backdrop-blur"><span class="text-lg font-extrabold leading-none">900</span><span class="ml-1 text-[11px] font-medium uppercase tracking-wide opacity-75">MAD/jour</span></span>
+            <span class="rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-slate-700 shadow">SUV Premium</span>
+          </div>
+        </div>
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="font-display text-lg font-bold text-slate-900">VW Touareg</h3>
+          <ul class="mt-4 grid grid-cols-2 gap-y-2 gap-x-3 text-sm">
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 19a6 6 0 0112 0M16 11.2a3 3 0 100-6M17 19a5.6 5.6 0 00-2-4.3"/></svg><span>5 places</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path stroke-linecap="round" d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10l1.4 1.4M18.4 5.6L17 7m-10 10l-1.4 1.4"/></svg><span>Automatique</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg><span>Clim.</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l1.6-4.6A2 2 0 018.5 7h7a2 2 0 011.9 1.4L19 13m-14 0h14a1 1 0 011 1v4h-2.5v-1.5h-11V18H4v-4a1 1 0 011-1z"/><circle cx="7.5" cy="16" r="1.2"/><circle cx="16.5" cy="16" r="1.2"/></svg><span>5 portes</span></li>
+          </ul>
+          <div class="mt-auto pt-5 space-y-2">
+            <button type="button" data-book-car="2" class="book-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-brand-800 focus:outline-none focus:ring-4 focus:ring-accent-500/30">
+              <span>Choisir ce véhicule</span>
+            </button>
+            <a href="tel:+212708008500" class="call-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-200 hover:text-slate-800">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 4.5h4l2 5-2.5 1.5a12 12 0 005 5L14.5 13l5 2v4a1.5 1.5 0 01-1.6 1.5C10.9 19.8 4.2 13.1 3 5.1A1.5 1.5 0 014.5 3.5z"/></svg> <span>Appeler l'agence</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Hyundai i20 -->
+      <article class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-cat="Citadine" data-car-idx="3">
+        <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+          <img src="images/hyundai-i20.jpg" alt="Hyundai i20" loading="lazy" class="card-img h-full w-full object-cover">
+          <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2">
+            <span class="rounded-xl bg-slate-950/85 px-3 py-1.5 text-white shadow-lg backdrop-blur"><span class="text-lg font-extrabold leading-none">300</span><span class="ml-1 text-[11px] font-medium uppercase tracking-wide opacity-75">MAD/jour</span></span>
+            <span class="rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-slate-700 shadow">Citadine</span>
+          </div>
+        </div>
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="font-display text-lg font-bold text-slate-900">Hyundai i20</h3>
+          <ul class="mt-4 grid grid-cols-2 gap-y-2 gap-x-3 text-sm">
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 19a6 6 0 0112 0M16 11.2a3 3 0 100-6M17 19a5.6 5.6 0 00-2-4.3"/></svg><span>5 places</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path stroke-linecap="round" d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10l1.4 1.4M18.4 5.6L17 7m-10 10l-1.4 1.4"/></svg><span>Manuelle</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg><span>Clim.</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l1.6-4.6A2 2 0 018.5 7h7a2 2 0 011.9 1.4L19 13m-14 0h14a1 1 0 011 1v4h-2.5v-1.5h-11V18H4v-4a1 1 0 011-1z"/><circle cx="7.5" cy="16" r="1.2"/><circle cx="16.5" cy="16" r="1.2"/></svg><span>5 portes</span></li>
+          </ul>
+          <div class="mt-auto pt-5 space-y-2">
+            <button type="button" data-book-car="3" class="book-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-brand-800 focus:outline-none focus:ring-4 focus:ring-accent-500/30">
+              <span>Choisir ce véhicule</span>
+            </button>
+            <a href="tel:+212708008500" class="call-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-200 hover:text-slate-800">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 4.5h4l2 5-2.5 1.5a12 12 0 005 5L14.5 13l5 2v4a1.5 1.5 0 01-1.6 1.5C10.9 19.8 4.2 13.1 3 5.1A1.5 1.5 0 014.5 3.5z"/></svg> <span>Appeler l'agence</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- VW Tiguan -->
+      <article class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-cat="SUV" data-car-idx="4">
+        <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+          <img src="images/vw-tiguan.jpg" alt="VW Tiguan" loading="lazy" class="card-img h-full w-full object-cover">
+          <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2">
+            <span class="rounded-xl bg-slate-950/85 px-3 py-1.5 text-white shadow-lg backdrop-blur"><span class="text-lg font-extrabold leading-none">600</span><span class="ml-1 text-[11px] font-medium uppercase tracking-wide opacity-75">MAD/jour</span></span>
+            <span class="rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-slate-700 shadow">SUV</span>
+          </div>
+        </div>
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="font-display text-lg font-bold text-slate-900">VW Tiguan</h3>
+          <ul class="mt-4 grid grid-cols-2 gap-y-2 gap-x-3 text-sm">
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 19a6 6 0 0112 0M16 11.2a3 3 0 100-6M17 19a5.6 5.6 0 00-2-4.3"/></svg><span>5 places</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path stroke-linecap="round" d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10l1.4 1.4M18.4 5.6L17 7m-10 10l-1.4 1.4"/></svg><span>Automatique</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg><span>Clim.</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l1.6-4.6A2 2 0 018.5 7h7a2 2 0 011.9 1.4L19 13m-14 0h14a1 1 0 011 1v4h-2.5v-1.5h-11V18H4v-4a1 1 0 011-1z"/><circle cx="7.5" cy="16" r="1.2"/><circle cx="16.5" cy="16" r="1.2"/></svg><span>5 portes</span></li>
+          </ul>
+          <div class="mt-auto pt-5 space-y-2">
+            <button type="button" data-book-car="4" class="book-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-brand-800 focus:outline-none focus:ring-4 focus:ring-accent-500/30">
+              <span>Choisir ce véhicule</span>
+            </button>
+            <a href="tel:+212708008500" class="call-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-200 hover:text-slate-800">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 4.5h4l2 5-2.5 1.5a12 12 0 005 5L14.5 13l5 2v4a1.5 1.5 0 01-1.6 1.5C10.9 19.8 4.2 13.1 3 5.1A1.5 1.5 0 014.5 3.5z"/></svg> <span>Appeler l'agence</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Mercedes CLA -->
+      <article class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-cat="Berline Premium" data-car-idx="5">
+        <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+          <img src="images/mercedes-cla.jpg" alt="Mercedes CLA" loading="lazy" class="card-img h-full w-full object-cover">
+          <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2">
+            <span class="rounded-xl bg-slate-950/85 px-3 py-1.5 text-white shadow-lg backdrop-blur"><span class="text-lg font-extrabold leading-none">1000</span><span class="ml-1 text-[11px] font-medium uppercase tracking-wide opacity-75">MAD/jour</span></span>
+            <span class="rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-slate-700 shadow">Berline Premium</span>
+          </div>
+        </div>
+        <div class="flex flex-1 flex-col p-5">
+          <h3 class="font-display text-lg font-bold text-slate-900">Mercedes CLA</h3>
+          <ul class="mt-4 grid grid-cols-2 gap-y-2 gap-x-3 text-sm">
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 19a6 6 0 0112 0M16 11.2a3 3 0 100-6M17 19a5.6 5.6 0 00-2-4.3"/></svg><span>5 places</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path stroke-linecap="round" d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10l1.4 1.4M18.4 5.6L17 7m-10 10l-1.4 1.4"/></svg><span>Automatique</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></svg><span>Clim.</span></li>
+            <li class="flex items-center gap-1.5 text-slate-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l1.6-4.6A2 2 0 018.5 7h7a2 2 0 011.9 1.4L19 13m-14 0h14a1 1 0 011 1v4h-2.5v-1.5h-11V18H4v-4a1 1 0 011-1z"/><circle cx="7.5" cy="16" r="1.2"/><circle cx="16.5" cy="16" r="1.2"/></svg><span>4 portes</span></li>
+          </ul>
+          <div class="mt-auto pt-5 space-y-2">
+            <button type="button" data-book-car="5" class="book-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-brand-800 focus:outline-none focus:ring-4 focus:ring-accent-500/30">
+              <span>Choisir ce véhicule</span>
+            </button>
+            <a href="tel:+212708008500" class="call-btn inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-200 hover:text-slate-800">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 4.5h4l2 5-2.5 1.5a12 12 0 005 5L14.5 13l5 2v4a1.5 1.5 0 01-1.6 1.5C10.9 19.8 4.2 13.1 3 5.1A1.5 1.5 0 014.5 3.5z"/></svg> <span>Appeler l'agence</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="reveal mt-12 rounded-2xl bg-slate-900 p-8 text-center sm:p-10">
+      <h3 id="customCarTitle" class="font-display text-xl font-extrabold text-white sm:text-2xl">Vous ne trouvez pas le modèle que vous cherchez ?</h3>
+      <p id="customCarSub" class="mx-auto mt-3 max-w-xl text-sm text-white/70">Nous avons d'autres véhicules disponibles hors saison. Dites-nous ce dont vous avez besoin, on vous propose le meilleur prix.</p>
+      <a href="https://wa.me/212708008500?text=Bonjour%20Cario%20Car%2C%20je%20souhaite%20avoir%20plus%20d%27informations%20sur%20vos%20voitures%20de%20location." target="_blank" rel="noopener" id="customCarBtn" class="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#1eb857]">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 004.84 1.24h.01c5.5 0 9.96-4.46 9.96-9.96A9.9 9.9 0 0022 6.98C22 2.99 17.53 2 12.04 2zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.54.05-1.04.09-1.76-.11-.4-.13-.94-.3-1.62-.59-2.86-1.23-4.72-4.1-4.86-4.29-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.59.8 2.03.87 2.18.07.14.12.31.02.5-.1.19-.15.31-.29.47-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.16.28.73 1.2 1.56 1.95 1.07.96 1.98 1.25 2.26 1.39.28.14.44.12.6-.07.17-.19.69-.8.87-1.08.17-.28.35-.23.59-.14.24.09 1.5.71 1.76.84.26.12.43.19.5.29.07.11.07.63-.17 1.31z"/></svg> <span>Demander un devis</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CALCULATEUR / RESERVATION FLOW ===== -->
+<section id="calculateur" class="bg-white py-16 sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="reveal mx-auto max-w-2xl text-center">
+      <span id="calcEyebrow" class="text-xs font-bold uppercase tracking-[0.2em] text-accent-600">Réservation rapide</span>
+      <h2 id="calcTitle" class="mt-3 font-display text-3xl font-extrabold text-slate-900 sm:text-4xl">Configurez votre location en 4 étapes</h2>
+      <p id="calcSub" class="mt-4 text-slate-600">Choisissez votre véhicule, vos dates, votre lieu de livraison et vos options. <span class="font-semibold text-slate-800">Aucun paiement en ligne</span> : validation directe sur WhatsApp.</p>
+    </div>
+
+    <!-- Step Indicator -->
+    <div class="reveal mx-auto mt-10 max-w-3xl">
+      <div class="grid grid-cols-4 gap-2 sm:gap-4" id="stepTabs">
+        <button type="button" data-goto-step="1" class="step-pill flex flex-col items-center gap-1.5 rounded-2xl border-2 border-accent-500 bg-accent-50/60 p-3 text-center transition">
+          <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-brand-600 text-xs font-extrabold text-white">1</span>
+          <span id="stpLbl1" class="text-xs font-bold text-slate-900">Véhicule</span>
+        </button>
+        <button type="button" data-goto-step="2" class="step-pill flex flex-col items-center gap-1.5 rounded-2xl border border-slate-200 bg-white p-3 text-center transition">
+          <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-slate-200 text-xs font-extrabold text-slate-700">2</span>
+          <span id="stpLbl2" class="text-xs font-semibold text-slate-600">Dates &amp; Lieu</span>
+        </button>
+        <button type="button" data-goto-step="3" class="step-pill flex flex-col items-center gap-1.5 rounded-2xl border border-slate-200 bg-white p-3 text-center transition">
+          <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-slate-200 text-xs font-extrabold text-slate-700">3</span>
+          <span id="stpLbl3" class="text-xs font-semibold text-slate-600">Options</span>
+        </button>
+        <button type="button" data-goto-step="4" class="step-pill flex flex-col items-center gap-1.5 rounded-2xl border border-slate-200 bg-white p-3 text-center transition">
+          <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-slate-200 text-xs font-extrabold text-slate-700">4</span>
+          <span id="stpLbl4" class="text-xs font-semibold text-slate-600">Confirmation</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="reveal mt-10 grid gap-6 lg:grid-cols-5">
+      <!-- Left Interactive Configurator -->
+      <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 sm:p-8 lg:col-span-3">
+
+        <!-- STEP 1: VEHICLE -->
+        <div id="stepPanel1" class="step-panel space-y-5">
+          <div>
+            <h3 id="s1Heading" class="font-display text-lg font-extrabold text-slate-900">Étape 1 — Sélectionnez votre véhicule</h3>
+            <p id="s1Hint" class="mt-1 text-xs text-slate-500">Tarif journalier tout compris (assurance &amp; kilométrage illimité).</p>
+          </div>
+
+          <div id="carCardsSelect" class="grid gap-3 sm:grid-cols-2"></div>
+
+          <select id="calcCar" class="sr-only" aria-hidden="true">
+            <option value="0">Peugeot 208 — 350 MAD/jour</option>
+            <option value="1">VW Golf R — 700 MAD/jour</option>
+            <option value="2">VW Touareg — 900 MAD/jour</option>
+            <option value="3">Hyundai i20 — 300 MAD/jour</option>
+            <option value="4">VW Tiguan — 600 MAD/jour</option>
+            <option value="5">Mercedes CLA — 1000 MAD/jour</option>
+          </select>
+
+          <div class="pt-2 flex justify-end">
+            <button type="button" data-goto-step="2" id="btnToStep2" class="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-800">
+              <span>Continuer : Dates &amp; Lieu</span> →
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2: DATES & PICKUP -->
+        <div id="stepPanel2" class="step-panel hidden space-y-6">
+          <div>
+            <h3 id="s2Heading" class="font-display text-lg font-extrabold text-slate-900">Étape 2 — Dates et lieu de prise en charge</h3>
+            <p id="s2Hint" class="mt-1 text-xs text-slate-500">Choisissez le point de remise et la période de location.</p>
+          </div>
+
+          <div>
+            <label for="calcPlace" id="lblPlace" class="block text-sm font-bold text-slate-900">Lieu de prise en charge / livraison</label>
+            <select id="calcPlace" class="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-800 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20">
+              <option value="0">À l'agence — Ain Diab (gratuit)</option>
+              <option value="1">Aéroport Mohammed V (+50 MAD)</option>
+              <option value="2">Hôtel / Livraison à domicile (+30 MAD)</option>
+            </select>
+          </div>
+
+          <div id="deliveryAddressWrap" class="hidden">
+            <label for="calcAddress" id="lblAddress" class="block text-sm font-bold text-slate-900">Précision (N° de vol, nom d'hôtel ou quartier)</label>
+            <input type="text" id="calcAddress" placeholder="Ex: Terminal 2 vol AT 765, Hôtel Four Seasons, Maarif..." class="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20">
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="calcDate" id="lblStartDate" class="block text-sm font-bold text-slate-900">Date de début</label>
+              <input type="date" id="calcDate" class="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-800 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20">
+            </div>
+            <div>
+              <label for="calcEndDate" id="lblEndDate" class="block text-sm font-bold text-slate-900">Date de retour</label>
+              <input type="date" id="calcEndDate" class="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-800 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20">
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="calcTime" id="lblPickupTime" class="block text-sm font-bold text-slate-900">Heure souhaitée</label>
+              <select id="calcTime" class="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-800 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20">
+                <option value="09:00">09:00</option>
+                <option value="10:00" selected>10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="12:00">12:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+                <option value="16:00">16:00</option>
+                <option value="18:00">18:00</option>
+                <option value="20:00">20:00</option>
+                <option value="22:00">22:00</option>
+              </select>
+            </div>
+            <div>
+              <div class="flex items-baseline justify-between">
+                <label for="calcDays" id="lblDays" class="block text-sm font-bold text-slate-900">Durée</label>
+                <output id="calcDaysOut" class="rounded-lg bg-brand-50 px-3 py-1 font-display text-sm font-extrabold text-brand-700">3 jours</output>
+              </div>
+              <input type="range" id="calcDays" min="1" max="30" step="1" value="3" class="mt-4 w-full cursor-pointer accent-brand-600">
+              <div class="mt-1 flex justify-between text-xs font-medium text-slate-400"><span>1j</span><span>10j+ (-10%)</span><span>30j</span></div>
+            </div>
+          </div>
+
+          <div id="longRentalBanner" class="hidden rounded-xl border border-accent-300 bg-accent-50 px-4 py-3 text-xs font-semibold text-accent-900">
+            Tarif longue durée (10 jours ou plus) appliqué automatiquement !
+          </div>
+
+          <div class="pt-2 flex items-center justify-between gap-3">
+            <button type="button" data-goto-step="1" id="btnBackTo1" class="rounded-xl border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-600 transition hover:bg-slate-50">← Retour</button>
+            <button type="button" data-goto-step="3" id="btnToStep3" class="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-800">
+              <span>Continuer : Options</span> →
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 3: EXTRAS & DRIVER -->
+        <div id="stepPanel3" class="step-panel hidden space-y-6">
+          <div>
+            <h3 id="s3Heading" class="font-display text-lg font-extrabold text-slate-900">Étape 3 — Options &amp; informations conducteur</h3>
+            <p id="s3Hint" class="mt-1 text-xs text-slate-500">Ajoutez des équipements ou laissez un message à l'agence.</p>
+          </div>
+
+          <div class="space-y-3" id="extrasList">
+            <label class="flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-slate-300">
+              <div class="flex items-center gap-3">
+                <input type="checkbox" class="extra-chk h-4 w-4 rounded accent-brand-600" data-extra-name="Siège bébé / enfant" data-extra-fee="0">
+                <div>
+                  <p class="text-sm font-bold text-slate-900">Siège bébé / rehausseur</p>
+                  <p class="text-xs text-slate-500">Sur demande, installé avant livraison</p>
+                </div>
+              </div>
+              <span class="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700">Offert</span>
+            </label>
+
+            <label class="flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-slate-300">
+              <div class="flex items-center gap-3">
+                <input type="checkbox" class="extra-chk h-4 w-4 rounded accent-brand-600" data-extra-name="2e conducteur" data-extra-fee="0">
+                <div>
+                  <p class="text-sm font-bold text-slate-900">Deuxième conducteur</p>
+                  <p class="text-xs text-slate-500">Permis de conduire requis à la remise</p>
+                </div>
+              </div>
+              <span class="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700">Offert</span>
+            </label>
+
+            <label class="flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-slate-300">
+              <div class="flex items-center gap-3">
+                <input type="checkbox" class="extra-chk h-4 w-4 rounded accent-brand-600" data-extra-name="Support téléphone & chargeur" data-extra-fee="0">
+                <div>
+                  <p class="text-sm font-bold text-slate-900">Support téléphone &amp; chargeur</p>
+                  <p class="text-xs text-slate-500">Inclus dans le véhicule</p>
+                </div>
+              </div>
+              <span class="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700">Inclus</span>
+            </label>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="custName" id="lblCustName" class="block text-sm font-bold text-slate-900">Votre nom complet (optionnel)</label>
+              <input type="text" id="custName" placeholder="Ex: Youssef Alami" class="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20">
+            </div>
+            <div>
+              <label for="custNote" id="lblCustNote" class="block text-sm font-bold text-slate-900">Note pour l'agence (optionnel)</label>
+              <input type="text" id="custNote" placeholder="Ex: Arrivée tardive, besoin facture..." class="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20">
+            </div>
+          </div>
+
+          <div class="pt-2 flex items-center justify-between gap-3">
+            <button type="button" data-goto-step="2" id="btnBackTo2" class="rounded-xl border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-600 transition hover:bg-slate-50">← Retour</button>
+            <button type="button" data-goto-step="4" id="btnToStep4" class="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-800">
+              <span>Vérifier &amp; Confirmer</span> →
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 4: CONFIRMATION -->
+        <div id="stepPanel4" class="step-panel hidden space-y-5">
+          <div>
+            <h3 id="s4Heading" class="font-display text-lg font-extrabold text-slate-900">Étape 4 — Votre message de réservation est prêt</h3>
+            <p id="s4Hint" class="mt-1 text-xs text-slate-500">Vérifiez les détails ci-dessous ou modifiez une étape avant d'envoyer sur WhatsApp.</p>
+          </div>
+
+          <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200">
+            <div class="flex items-center justify-between mb-2">
+              <span id="previewLbl" class="text-xs font-bold uppercase tracking-wider text-slate-500">Aperçu du message WhatsApp</span>
+              <button type="button" id="copyMsgBtn" class="text-xs font-bold text-accent-700 hover:underline">Copier le texte</button>
+            </div>
+            <pre id="waMsgPreview" class="whitespace-pre-wrap font-sans text-xs leading-relaxed text-slate-700"></pre>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-goto-step="1" class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-200">Modifier véhicule</button>
+            <button type="button" data-goto-step="2" class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-200">Modifier dates/lieu</button>
+            <button type="button" data-goto-step="3" class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-200">Modifier options</button>
+          </div>
+
+          <div class="pt-2 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <button type="button" data-goto-step="3" id="btnBackTo3" class="rounded-xl border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-600 transition hover:bg-slate-50">← Retour</button>
+            <a id="step4WaBtn" href="#" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#1eb857]">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 004.84 1.24h.01c5.5 0 9.96-4.46 9.96-9.96A9.9 9.9 0 0022 6.98C22 2.99 17.53 2 12.04 2zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.54.05-1.04.09-1.76-.11-.4-.13-.94-.3-1.62-.59-2.86-1.23-4.72-4.1-4.86-4.29-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.59.8 2.03.87 2.18.07.14.12.31.02.5-.1.19-.15.31-.29.47-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.16.28.73 1.2 1.56 1.95 1.07.96 1.98 1.25 2.26 1.39.28.14.44.12.6-.07.17-.19.69-.8.87-1.08.17-.28.35-.23.59-.14.24.09 1.5.71 1.76.84.26.12.43.19.5.29.07.11.07.63-.17 1.31z"/></svg> <span>Envoyer sur WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-8 flex items-start gap-3 rounded-xl bg-brand-50 p-4 text-sm text-brand-900">
+          <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white text-brand-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7.5 3v5.4c0 4.4-3.1 8.3-7.5 9.6-4.4-1.3-7.5-5.2-7.5-9.6V6L12 3z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.2l2.1 2.1L15.5 10"/></svg></span>
+          <p id="calcGuarantee" class="leading-relaxed">Assurance tous risques et kilométrage illimité inclus dans le tarif. Le dépôt de garantie et le montant exact sont précisés sur WhatsApp.</p>
+        </div>
+      </div>
+
+      <!-- Right Live Summary Card -->
+      <div class="rounded-2xl bg-slate-900 p-6 shadow-glow sm:p-8 lg:col-span-2">
+        <h3 id="sumTitle" class="font-display text-lg font-bold text-white">Votre estimation</h3>
+        <p id="sumSubtitle" class="mt-1 text-xs text-white/50">Montant indicatif, confirmé sur WhatsApp.</p>
+
+        <dl class="mt-6 space-y-3 text-sm">
+          <div class="flex items-start justify-between gap-3 border-b border-white/10 pb-3">
+            <dt id="dtCar" class="text-white/60">Véhicule</dt>
+            <dd id="sumCar" class="text-right font-semibold text-white">—</dd>
+          </div>
+          <div class="flex items-start justify-between gap-3 border-b border-white/10 pb-3">
+            <dt id="dtPlace" class="text-white/60">Prise en charge</dt>
+            <dd id="sumPlace" class="text-right font-semibold text-white">—</dd>
+          </div>
+          <div class="flex items-start justify-between gap-3 border-b border-white/10 pb-3">
+            <dt id="dtDate" class="text-white/60">Départ &amp; Retour</dt>
+            <dd id="sumDate" class="text-right font-semibold text-white">—</dd>
+          </div>
+          <div class="flex items-start justify-between gap-3 border-b border-white/10 pb-3">
+            <dt id="dtDays" class="text-white/60">Durée</dt>
+            <dd id="sumDays" class="text-right font-semibold text-white">—</dd>
+          </div>
+          <div id="sumExtrasRow" class="hidden items-start justify-between gap-3 border-b border-white/10 pb-3">
+            <dt id="dtExtras" class="text-white/60">Options</dt>
+            <dd id="sumExtras" class="text-right font-semibold text-white">—</dd>
+          </div>
+          <div class="flex items-start justify-between gap-3 border-b border-white/10 pb-3">
+            <dt class="text-white/60"><span id="dtRental">Location</span> (<span id="calcPerDay" class="text-white/80">0 MAD/jour</span>)</dt>
+            <dd id="sumSub" class="text-right font-semibold text-white">—</dd>
+          </div>
+          <div id="sumFeeRow" class="hidden items-start justify-between gap-3 border-b border-white/10 pb-3">
+            <dt id="dtFee" class="text-white/60">Livraison</dt>
+            <dd id="sumFee" class="text-right font-semibold text-white">—</dd>
+          </div>
+        </dl>
+
+        <div class="mt-6 flex items-end justify-between gap-3 rounded-xl bg-white/5 px-4 py-4 ring-1 ring-white/10">
+          <span id="dtTotal" class="text-sm font-semibold text-white/70">Total estimé</span>
+          <span id="sumTotal" class="font-display text-2xl font-extrabold text-accent-400">—</span>
+        </div>
+
+        <a id="calcConfirm" href="#" target="_blank" rel="noopener" class="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-4 text-sm font-bold text-white transition hover:bg-[#1eb857] focus:outline-none focus:ring-4 focus:ring-[#25D366]/30">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 004.84 1.24h.01c5.5 0 9.96-4.46 9.96-9.96A9.9 9.9 0 0022 6.98C22 2.99 17.53 2 12.04 2zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.54.05-1.04.09-1.76-.11-.4-.13-.94-.3-1.62-.59-2.86-1.23-4.72-4.1-4.86-4.29-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.59.8 2.03.87 2.18.07.14.12.31.02.5-.1.19-.15.31-.29.47-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.16.28.73 1.2 1.56 1.95 1.07.96 1.98 1.25 2.26 1.39.28.14.44.12.6-.07.17-.19.69-.8.87-1.08.17-.28.35-.23.59-.14.24.09 1.5.71 1.76.84.26.12.43.19.5.29.07.11.07.63-.17 1.31z"/></svg> <span id="calcConfirmTxt">Confirmer ma réservation sur WhatsApp</span>
+        </a>
+
+        <p id="calcFootNote" class="mt-4 flex items-center justify-center gap-2 text-center text-xs text-white/45">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7.5 3v5.4c0 4.4-3.1 8.3-7.5 9.6-4.4-1.3-7.5-5.2-7.5-9.6V6L12 3z"/></svg>
+          <span>Aucun paiement en ligne · Aucun compte à créer</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ETAPES ===== -->
+<section id="etapes" class="bg-white py-16 sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="reveal mx-auto max-w-2xl text-center">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-accent-600">Simple &amp; rapide</span>
+      <h2 class="mt-3 font-display text-3xl font-extrabold text-slate-900 sm:text-4xl">Comment ça marche ?</h2>
+      <p class="mt-4 text-slate-600">Quatre étapes, zéro friction : de la réservation à la clé en main, sans aucun paiement en ligne.</p>
+    </div>
+    <ol class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"><li class="reveal rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"><span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-accent-500 font-display text-lg font-extrabold text-white">1</span><h3 class="mt-4 font-display text-base font-bold text-slate-900">Choisissez</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Parcourez la flotte et sélectionnez le véhicule qui vous convient, avec son tarif par jour.</p></li><li class="reveal rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"><span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-accent-500 font-display text-lg font-extrabold text-white">2</span><h3 class="mt-4 font-display text-base font-bold text-slate-900">Estimez</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Indiquez votre lieu de prise en charge, la date de début et la durée : le total se calcule automatiquement.</p></li><li class="reveal rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"><span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-accent-500 font-display text-lg font-extrabold text-white">3</span><h3 class="mt-4 font-display text-base font-bold text-slate-900">Validez sur WhatsApp</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Un message pré-rempli part sur WhatsApp avec le modèle, les dates et le montant estimé.</p></li><li class="reveal rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"><span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-accent-500 font-display text-lg font-extrabold text-white">4</span><h3 class="mt-4 font-display text-base font-bold text-slate-900">Recevez</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Nous confirmons la disponibilité et la livraison, puis la voiture est à vous, clé en main.</p></li></ol>
+  </div>
+</section>
+
+<!-- ===== AVANTAGES ===== -->
+<section id="avantages" class="bg-slate-50 py-16 sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="reveal mx-auto max-w-2xl text-center">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-accent-600">Pourquoi nous</span>
+      <h2 class="mt-3 font-display text-3xl font-extrabold text-slate-900 sm:text-4xl">Une location sans mauvaise surprise</h2>
+    </div>
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"><div class="reveal rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"><div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-600/10 text-brand-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7.5 3v5.4c0 4.4-3.1 8.3-7.5 9.6-4.4-1.3-7.5-5.2-7.5-9.6V6L12 3z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.2l2.1 2.1L15.5 10"/></svg></div><h3 class="mt-4 font-display text-base font-bold text-slate-900">Flotte vérifiée</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Chaque véhicule passe un contrôle technique et un entretien avant de rejoindre la flotte.</p></div><div class="reveal rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"><div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-600/10 text-brand-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path stroke-linecap="round" stroke-linejoin="round" d="M10.9 12.1L20 3m-3 3l2 2m-4 0l2 2"/></svg></div><h3 class="mt-4 font-display text-base font-bold text-slate-900">Tarifs transparents</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Le prix affiché est le prix final : assurance, kilométrage et livraison sont inclus.</p></div><div class="reveal rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"><div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-600/10 text-brand-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3.2 1.9"/></svg></div><h3 class="mt-4 font-display text-base font-bold text-slate-900">Livraison rapide</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Le véhicule vous est livré à l'aéroport, à l'hôtel ou à votre adresse.</p></div><div class="reveal rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"><div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-600/10 text-brand-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 19a6 6 0 0112 0M16 11.2a3 3 0 100-6M17 19a5.6 5.6 0 00-2-4.3"/></svg></div><h3 class="mt-4 font-display text-base font-bold text-slate-900">Service client</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Une équipe joignable 7j/7 sur WhatsApp, en darija, français ou arabe.</p></div></div>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"><div class="reveal rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200"><p class="font-display text-sm font-bold text-slate-900">Livraison partout à Casa</p><p class="mt-1.5 text-sm text-slate-600">Aéroport Mohammed V, hôtel, bureau ou domicile : la voiture vient à vous.</p></div><div class="reveal rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200"><p class="font-display text-sm font-bold text-slate-900">Flotte premium 2023+</p><p class="mt-1.5 text-sm text-slate-600">Des modèles récents, climatisés, avec assurance tous risques incluse.</p></div><div class="reveal rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200"><p class="font-display text-sm font-bold text-slate-900">Kilométrage illimité</p><p class="mt-1.5 text-sm text-slate-600">Conduisez autant que vous voulez, partout au Maroc.</p></div><div class="reveal rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200"><p class="font-display text-sm font-bold text-slate-900">Sans caution élevée</p><p class="mt-1.5 text-sm text-slate-600">Dépôt de garantie léger, expliqué et négocié directement sur WhatsApp.</p></div></div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="bg-white py-16 sm:py-24">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+    <div class="reveal text-center">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-accent-600">Questions fréquentes</span>
+      <h2 class="mt-3 font-display text-3xl font-extrabold text-slate-900 sm:text-4xl">Tout ce que vous voulez savoir</h2>
+    </div>
+    <div class="reveal mt-10"><div class="border-b border-slate-200 last:border-0"><button type="button" data-faq="faq-0" class="flex w-full items-center justify-between gap-4 py-5 text-left font-display text-base font-semibold text-slate-900"><span>Livrez-vous à l'aéroport Mohammed V ?</span><svg class="w-4 h-4 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div id="faq-0" class="hidden pb-5 text-sm leading-relaxed text-slate-600">Oui, la livraison à l'aéroport Mohammed V est possible, avec un petit frais de service indiqué dans l'estimateur. Notre équipe vous attend avec le véhicule et les clés.</div></div><div class="border-b border-slate-200 last:border-0"><button type="button" data-faq="faq-1" class="flex w-full items-center justify-between gap-4 py-5 text-left font-display text-base font-semibold text-slate-900"><span>Faut-il laisser une caution ?</span><svg class="w-4 h-4 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div id="faq-1" class="hidden pb-5 text-sm leading-relaxed text-slate-600">Un dépôt de garantie léger est demandé à la prise en charge. Son montant exact vous est communiqué sur WhatsApp selon le modèle choisi.</div></div><div class="border-b border-slate-200 last:border-0"><button type="button" data-faq="faq-2" class="flex w-full items-center justify-between gap-4 py-5 text-left font-display text-base font-semibold text-slate-900"><span>Quels documents faut-il prévoir ?</span><svg class="w-4 h-4 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div id="faq-2" class="hidden pb-5 text-sm leading-relaxed text-slate-600">Une pièce d'identité en cours de validité (CIN ou passeport) et un permis de conduire suffisent pour la plupart des modèles.</div></div><div class="border-b border-slate-200 last:border-0"><button type="button" data-faq="faq-3" class="flex w-full items-center justify-between gap-4 py-5 text-left font-display text-base font-semibold text-slate-900"><span>Le kilométrage est-il limité ?</span><svg class="w-4 h-4 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div id="faq-3" class="hidden pb-5 text-sm leading-relaxed text-slate-600">Le kilométrage est illimité sur l'ensemble de nos formules : vous payez le nombre de jours, pas les kilomètres.</div></div><div class="border-b border-slate-200 last:border-0"><button type="button" data-faq="faq-4" class="flex w-full items-center justify-between gap-4 py-5 text-left font-display text-base font-semibold text-slate-900"><span>Puis-je faire une location longue durée ?</span><svg class="w-4 h-4 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div id="faq-4" class="hidden pb-5 text-sm leading-relaxed text-slate-600">Oui, à partir d'une semaine le tarif journalier diminue. Envoyez-nous votre demande sur WhatsApp avec la durée et le modèle souhaité.</div></div></div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="bg-slate-50 py-16 sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="reveal overflow-hidden rounded-3xl bg-slate-900 shadow-glow">
+      <div class="grid gap-8 p-8 sm:p-12 lg:grid-cols-2 lg:items-center">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-accent-400">Contact</span>
+          <h2 class="mt-3 font-display text-2xl font-extrabold text-white sm:text-3xl">Une question ? Parlons-en sur WhatsApp</h2>
+          <p class="mt-4 max-w-md text-sm leading-relaxed text-white/70">Notre équipe répond en quelques minutes, du lundi au dimanche. Demandez la disponibilité, le tarif exact ou la livraison.</p>
+
+          <div class="mt-8 space-y-3">
+            <a href="https://wa.me/212708008500?text=Bonjour%20Cario%20Car%2C%20je%20souhaite%20avoir%20plus%20d%27informations%20sur%20vos%20voitures%20de%20location." target="_blank" rel="noopener" class="flex items-center gap-3 rounded-xl bg-[#25D366] px-5 py-4 font-bold text-white transition hover:bg-[#1eb857]">
+              <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/20"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 004.84 1.24h.01c5.5 0 9.96-4.46 9.96-9.96A9.9 9.9 0 0022 6.98C22 2.99 17.53 2 12.04 2zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.54.05-1.04.09-1.76-.11-.4-.13-.94-.3-1.62-.59-2.86-1.23-4.72-4.1-4.86-4.29-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.59.8 2.03.87 2.18.07.14.12.31.02.5-.1.19-.15.31-.29.47-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.16.28.73 1.2 1.56 1.95 1.07.96 1.98 1.25 2.26 1.39.28.14.44.12.6-.07.17-.19.69-.8.87-1.08.17-.28.35-.23.59-.14.24.09 1.5.71 1.76.84.26.12.43.19.5.29.07.11.07.63-.17 1.31z"/></svg></span>
+              <span class="text-sm">0708008500</span>
+            </a>
+            <a href="tel:+212708008500" class="flex items-center gap-3 rounded-xl bg-white/5 px-5 py-4 text-sm font-semibold text-white ring-1 ring-white/15 transition hover:bg-white/10">
+              <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/10"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 4.5h4l2 5-2.5 1.5a12 12 0 005 5L14.5 13l5 2v4a1.5 1.5 0 01-1.6 1.5C10.9 19.8 4.2 13.1 3 5.1A1.5 1.5 0 014.5 3.5z"/></svg></span>
+              Appeler l'agence
+            </a>
+            <div class="flex items-start gap-3 px-5 py-2 text-sm text-white/70">
+              <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/10"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.2 7-11a7 7 0 10-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+              <span class="pt-2">Ain Diab, Corniche, Casablanca</span>
+            </div>
+            <div class="flex items-start gap-3 px-5 py-2 text-sm text-white/70">
+              <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/10"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3.2 1.9"/></svg></span>
+              <span class="pt-2">Lun – Sam : 8h00 – 20h00 · Dim : 9h00 – 14h00</span>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <a href="https://www.instagram.com/lannexe.car/#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-xl bg-white/5 px-4 py-2.5 text-sm font-semibold text-white ring-1 ring-white/15 transition hover:bg-white/10"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg><span>@lannexe.car</span></a>
+              <a href="https://www.instagram.com/car.cario/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-xl bg-white/5 px-4 py-2.5 text-sm font-semibold text-white ring-1 ring-white/15 transition hover:bg-white/10"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg><span>@car.cario</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10">
+          <h3 class="font-display text-lg font-bold text-white">Réservation rapide</h3>
+          <p class="mt-1.5 text-sm text-white/60">Choisissez votre modèle pour ouvrir le configurateur pré-sélectionné.</p>
+          <div class="mt-5 space-y-2.5">
+            <button type="button" data-book-car="0" class="flex w-full items-center justify-between gap-3 rounded-xl bg-white/10 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/20"><span class="truncate">Peugeot 208</span><span class="shrink-0 text-xs font-bold text-accent-400">350 MAD</span></button>
+            <button type="button" data-book-car="1" class="flex w-full items-center justify-between gap-3 rounded-xl bg-white/10 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/20"><span class="truncate">VW Golf R</span><span class="shrink-0 text-xs font-bold text-accent-400">700 MAD</span></button>
+            <button type="button" data-book-car="2" class="flex w-full items-center justify-between gap-3 rounded-xl bg-white/10 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/20"><span class="truncate">VW Touareg</span><span class="shrink-0 text-xs font-bold text-accent-400">900 MAD</span></button>
+            <button type="button" data-book-car="3" class="flex w-full items-center justify-between gap-3 rounded-xl bg-white/10 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/20"><span class="truncate">Hyundai i20</span><span class="shrink-0 text-xs font-bold text-accent-400">300 MAD</span></button>
+            <button type="button" data-book-car="4" class="flex w-full items-center justify-between gap-3 rounded-xl bg-white/10 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/20"><span class="truncate">VW Tiguan</span><span class="shrink-0 text-xs font-bold text-accent-400">600 MAD</span></button>
+            <button type="button" data-book-car="5" class="flex w-full items-center justify-between gap-3 rounded-xl bg-white/10 px-4 py-3 text-sm font-medium text-white transition hover:bg-white/20"><span class="truncate">Mercedes CLA</span><span class="shrink-0 text-xs font-bold text-accent-400">1000 MAD</span></button>
+          </div>
+          <a href="https://www.google.com/maps/place/CARIO+CAR/@33.5682511,-7.7143275,14z/data=!4m10!1m2!2m1!1slocation+de+voiture+Ain+Diab+Casablanca!3m6!1s0xda7d3d2c1951721:0xfbbe8494e17dadf3!8m2!3d33.5682511!4d-7.6762187!15sCidsb2NhdGlvbiBkZSB2b2l0dXJlIEFpbiBEaWFiIENhc2FibGFuY2GSARFjYXJfcmVudGFsX2FnZW5jeeABAA!16s%2Fg%2F11j1g2hd8t?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 px-4 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.2 7-11a7 7 0 10-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg> Voir sur Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="border-t border-slate-200 bg-white">
+  <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+    <div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex h-20 w-20 items-center justify-center overflow-hidden rounded-xl bg-slate-950"><img src="images/cario-car-logo.png" alt="Cario Car" class="h-full w-full object-cover"></span>
+        <span>
+          <span class="block font-display text-sm font-extrabold text-slate-900">Cario Car</span>
+          <span class="block text-[11px] uppercase tracking-wider text-slate-500">Casablanca · Maroc</span>
+        </span>
+      </div>
+      <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-slate-500">
+        <a href="https://www.instagram.com/lannexe.car/#" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 transition hover:text-brand-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg><span>@lannexe.car</span></a>
+        <a href="https://www.instagram.com/car.cario/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 transition hover:text-brand-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg><span>@car.cario</span></a>
+        <a href="#flotte" class="transition hover:text-brand-600">Flotte</a>
+        <a href="#etapes" class="transition hover:text-brand-600">Comment ça marche</a>
+        <a href="#faq" class="transition hover:text-brand-600">FAQ</a>
+        <a href="#contact" class="transition hover:text-brand-600">Contact</a>
+      </nav>
+    </div>
+    <div class="mt-8 border-t border-slate-100 pt-6 text-center text-xs text-slate-400">
+      © <span id="year">2026</span> Cario Car. Tous droits réservés. · Location de voitures à Casablanca
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/212708008500?text=Bonjour%20Cario%20Car%2C%20je%20souhaite%20avoir%20plus%20d%27informations%20sur%20vos%20voitures%20de%20location." target="_blank" rel="noopener" aria-label="Réserver sur WhatsApp"
+   class="fixed bottom-5 right-5 z-50 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-soft transition hover:scale-105 hover:bg-[#1eb857] focus:outline-none focus:ring-4 focus:ring-[#25D366]/40">
+  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 004.84 1.24h.01c5.5 0 9.96-4.46 9.96-9.96A9.9 9.9 0 0022 6.98C22 2.99 17.53 2 12.04 2zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.54.05-1.04.09-1.76-.11-.4-.13-.94-.3-1.62-.59-2.86-1.23-4.72-4.1-4.86-4.29-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.59.8 2.03.87 2.18.07.14.12.31.02.5-.1.19-.15.31-.29.47-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.16.28.73 1.2 1.56 1.95 1.07.96 1.98 1.25 2.26 1.39.28.14.44.12.6-.07.17-.19.69-.8.87-1.08.17-.28.35-.23.59-.14.24.09 1.5.71 1.76.84.26.12.43.19.5.29.07.11.07.63-.17 1.31z"/></svg>
+</a>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var btn = document.getElementById('navToggle');
+    var menu = document.getElementById('navMenu');
+    if (btn && menu) {
+      btn.addEventListener('click', function () {
+        menu.classList.toggle('hidden');
+        btn.setAttribute('aria-expanded', menu.classList.contains('hidden') ? 'false' : 'true');
+      });
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+    var chips = document.querySelectorAll('[data-filter]');
+    var cards = document.querySelectorAll('[data-cat]');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var f = chip.getAttribute('data-filter');
+        chips.forEach(function (c) {
+          c.classList.remove('bg-brand-600', 'text-white', 'shadow');
+          c.classList.add('bg-white', 'text-slate-600');
+        });
+        chip.classList.add('bg-brand-600', 'text-white', 'shadow');
+        chip.classList.remove('bg-white', 'text-slate-600');
+        cards.forEach(function (card) {
+          card.style.display = ((f === 'all') || card.getAttribute('data-cat') === f) ? '' : 'none';
+        });
+      });
+    });
+
+    document.querySelectorAll('[data-faq]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var panel = document.getElementById(b.getAttribute('data-faq'));
+        var open = panel.classList.contains('hidden');
+        document.querySelectorAll('[data-faq]').forEach(function (other) {
+          var p = document.getElementById(other.getAttribute('data-faq'));
+          if (p) {
+            p.classList.add('hidden');
+            var sv = other.querySelector('svg');
+            if (sv) sv.style.transform = 'rotate(0deg)';
+          }
+        });
+        if (open && panel) {
+          panel.classList.remove('hidden');
+          var s = b.querySelector('svg');
+          if (s) s.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+
+    var header = document.getElementById('header');
+    window.addEventListener('scroll', function () {
+      if (header) header.classList.toggle('shadow-soft', window.scrollY > 20);
+    });
+
+    var y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+  });
+</script>
+<script>
+window.__FLEET__ = [
+  {"name": "Peugeot 208", "price": 350, "price10": 315, "cat": "Citadine", "img": "images/peugeot-208.jpg"},
+  {"name": "VW Golf R", "price": 700, "price10": 630, "cat": "Sportive", "img": "images/vw-golf-r.jpg"},
+  {"name": "VW Touareg", "price": 900, "price10": 810, "cat": "SUV Premium", "img": "images/vw-touareg.jpg"},
+  {"name": "Hyundai i20", "price": 300, "price10": 270, "cat": "Citadine", "img": "images/hyundai-i20.jpg"},
+  {"name": "VW Tiguan", "price": 600, "price10": 540, "cat": "SUV", "img": "images/vw-tiguan.jpg"},
+  {"name": "Mercedes CLA", "price": 1000, "price10": 900, "cat": "Berline Premium", "img": "images/mercedes-cla.jpg"}
+];
+window.__PLACES__ = [
+  {"label": "À l'agence — Ain Diab", "fee": 0},
+  {"label": "Aéroport Mohammed V", "fee": 50},
+  {"label": "Hôtel / Livraison à domicile", "fee": 30}
+];
+window.__AGENCY__ = "Cario Car";
+window.__WA__ = "212708008500";
+</script>
+<script>
+(function () {
+  var FLEET = window.__FLEET__ || [];
+  var PLACES = window.__PLACES__ || [];
+  var AGENCY = window.__AGENCY__ || '';
+  var WA = window.__WA__ || '';
+  var currentLang = 'fr';
+  var currentStep = 1;
+
+  var I18N = {
+    fr: {
+      dir: 'ltr',
+      hdrSub: 'Location de voitures',
+      nav: ['Flotte', 'Calculateur', 'Comment ça marche', 'Avantages', 'FAQ', 'Contact'],
+      heroBadge: 'Location de voitures à Casablanca',
+      heroTitle: 'Location de voitures haut de gamme à Casablanca',
+      heroDesc: "Cario Car, c'est la location de voiture sans compromis : une flotte sélectionnée — citadines, SUV et berlines premium — entretenue avec soin, disponible 7j/7 à Casablanca. Vous choisissez, nous livrons : à l'aéroport Mohammed V, à votre hôtel ou devant votre porte.",
+      heroPrimary: 'Configurer ma réservation',
+      heroSecondary: 'Voir la flotte',
+      from: 'À partir de',
+      pill1: 'Assurance incluse',
+      pill2: 'Livraison en 30 min',
+      stats: ['véhicules en moyenne', 'disponibilité & livraison', 'frais cachés', 'assistance WhatsApp'],
+      fleetEyebrow: 'Notre flotte',
+      fleetTitle: 'Choisissez la voiture de votre voyage',
+      fleetSub: 'Des véhicules propres, climatisés et prêts à partir. Cliquez sur une voiture pour configurer vos dates, options et livraison.',
+      chooseBtn: 'Choisir ce véhicule',
+      callBtn: "Appeler l'agence",
+      calcEyebrow: 'Réservation rapide',
+      calcTitle: 'Configurez votre location en 4 étapes',
+      calcSub: 'Choisissez votre véhicule, vos dates, votre lieu de livraison et vos options. Aucun paiement en ligne : validation directe sur WhatsApp.',
+      steps: ['Véhicule', 'Dates & Lieu', 'Options', 'Confirmation'],
+      s1Heading: 'Étape 1 — Sélectionnez votre véhicule',
+      s1Hint: 'Tarif journalier tout compris (assurance & kilométrage illimité).',
+      s2Heading: 'Étape 2 — Dates et lieu de prise en charge',
+      s2Hint: 'Choisissez le point de remise et la période de location.',
+      s3Heading: 'Étape 3 — Options & informations conducteur',
+      s3Hint: "Ajoutez des équipements ou laissez un message à l'agence.",
+      s4Heading: 'Étape 4 — Votre message de réservation est prêt',
+      s4Hint: "Vérifiez les détails ci-dessous ou modifiez une étape avant d'envoyer sur WhatsApp.",
+      sumTitle: 'Votre estimation',
+      sumSubtitle: 'Montant indicatif, confirmé sur WhatsApp.',
+      confirmWa: 'Confirmer ma réservation sur WhatsApp',
+      sendWa: 'Envoyer sur WhatsApp',
+      daySing: 'jour',
+      dayPlur: 'jours',
+      copied: 'Copié !',
+      copy: 'Copier le texte'
+    },
+    en: {
+      dir: 'ltr',
+      hdrSub: 'Car Rental',
+      nav: ['Fleet', 'Calculator', 'How it works', 'Benefits', 'FAQ', 'Contact'],
+      heroBadge: 'Car Rental in Casablanca',
+      heroTitle: 'Premium Car Rental in Casablanca',
+      heroDesc: 'Cario Car delivers hassle-free car rental: a curated fleet of city cars, SUVs, and premium sedans maintained to perfection, available 7/7 in Casablanca. Pick your car and we deliver to Mohammed V Airport, your hotel, or your doorstep.',
+      heroPrimary: 'Configure my booking',
+      heroSecondary: 'Browse fleet',
+      from: 'Starting from',
+      pill1: 'Insurance included',
+      pill2: '30-min delivery',
+      stats: ['vehicles on average', 'availability & delivery', 'hidden fees', 'WhatsApp support'],
+      fleetEyebrow: 'Our Fleet',
+      fleetTitle: 'Choose the car for your trip',
+      fleetSub: 'Clean, air-conditioned vehicles ready to go. Select a car to set your dates, delivery location, and extras.',
+      chooseBtn: 'Select this vehicle',
+      callBtn: 'Call agency',
+      calcEyebrow: 'Quick Booking',
+      calcTitle: 'Configure your rental in 4 steps',
+      calcSub: 'Pick your vehicle, dates, pickup location, and extras. No online payment required — confirm directly on WhatsApp.',
+      steps: ['Vehicle', 'Dates & Place', 'Extras', 'Confirm'],
+      s1Heading: 'Step 1 — Select your vehicle',
+      s1Hint: 'All-inclusive daily rate (insurance & unlimited mileage).',
+      s2Heading: 'Step 2 — Dates and pickup location',
+      s2Hint: 'Choose your handover point and rental period.',
+      s3Heading: 'Step 3 — Extras & driver notes',
+      s3Hint: 'Add optional gear or leave a note for the agency.',
+      s4Heading: 'Step 4 — Your booking message is ready',
+      s4Hint: 'Review your summary below or edit any step before sending on WhatsApp.',
+      sumTitle: 'Your Estimate',
+      sumSubtitle: 'Indicative total, confirmed on WhatsApp.',
+      confirmWa: 'Confirm booking on WhatsApp',
+      sendWa: 'Send via WhatsApp',
+      daySing: 'day',
+      dayPlur: 'days',
+      copied: 'Copied!',
+      copy: 'Copy text'
+    },
+    ar: {
+      dir: 'rtl',
+      hdrSub: 'كراء السيارات',
+      nav: ['الأسطول', 'حاسبة السعر', 'كيف يعمل', 'المزايا', 'الأسئلة الشائعة', 'اتصل بنا'],
+      heroBadge: 'كراء السيارات في الدار البيضاء',
+      heroTitle: 'كراء سيارات فاخرة في الدار البيضاء',
+      heroDesc: 'كاريو كار توفر لك تجربة كراء سيارات بدون تعقيد: أسطول مختار بعناية من السيارات الاقتصادية، الدفع الرباعي والسيدان الفاخرة، متاح 7/7 في الدار البيضاء مع التوصيل إلى مطار محمد الخامس، الفندق أو باب منزلك.',
+      heroPrimary: 'احجز سيارتك الآن',
+      heroSecondary: 'تصفح الأسطول',
+      from: 'ابتداءً من',
+      pill1: 'تأمين شامل',
+      pill2: 'توصيل خلال 30 دقيقة',
+      stats: ['سيارة في المتوسط', 'توفر وتوصيل', 'رسوم خفية', 'دعم عبر واتساب'],
+      fleetEyebrow: 'أسطولنا',
+      fleetTitle: 'اختر سيارة رحلتك',
+      fleetSub: 'سيارات نظيفة ومكيفة وجاهزة للانطلاق. اختر سيارتك لتحديد التواريخ ومكان التوصيل والإضافات.',
+      chooseBtn: 'اختر هذه السيارة',
+      callBtn: 'اتصل بالوكالة',
+      calcEyebrow: 'حجز سريع',
+      calcTitle: 'جهّز حجزك في 4 خطوات',
+      calcSub: 'اختر السيارة والتواريخ ومكان الاستلام والإضافات. بدون دفع إلكتروني — التأكيد مباشرة عبر واتساب.',
+      steps: ['السيارة', 'التاريخ والمكان', 'الإضافات', 'التأكيد'],
+      s1Heading: 'الخطوة 1 — اختر سيارتك',
+      s1Hint: 'السعر اليومي شامل التأمين وكيلومترات غير محدودة.',
+      s2Heading: 'الخطوة 2 — التواريخ ومكان الاستلام',
+      s2Hint: 'حدد نقطة التسليم ومدة الكراء.',
+      s3Heading: 'الخطوة 3 — الإضافات وملاحظات السائق',
+      s3Hint: 'أضف تجهيزات مجانية أو ملاحظة للوكالة.',
+      s4Heading: 'الخطوة 4 — رسالة الحجز جاهزة',
+      s4Hint: 'راجع التفاصيل أدناه قبل الإرسال عبر واتساب.',
+      sumTitle: 'التكلفة التقديرية',
+      sumSubtitle: 'مبلغ تقديري يتم تأكيده عبر واتساب.',
+      confirmWa: 'تأكيد الحجز عبر واتساب',
+      sendWa: 'إرسال عبر واتساب',
+      daySing: 'يوم',
+      dayPlur: 'أيام',
+      copied: 'تم النسخ!',
+      copy: 'نسخ النص'
+    }
+  };
+
+  var carSel = document.getElementById('calcCar');
+  var placeSel = document.getElementById('calcPlace');
+  var dateInp = document.getElementById('calcDate');
+  var endDateInp = document.getElementById('calcEndDate');
+  var timeSel = document.getElementById('calcTime');
+  var daysInp = document.getElementById('calcDays');
+  var addressWrap = document.getElementById('deliveryAddressWrap');
+  var addressInp = document.getElementById('calcAddress');
+  var custNameInp = document.getElementById('custName');
+  var custNoteInp = document.getElementById('custNote');
+  var longBanner = document.getElementById('longRentalBanner');
+  var carCardsContainer = document.getElementById('carCardsSelect');
+
+  if (!carSel || !placeSel || !daysInp) return;
+
+  var daysOut = document.getElementById('calcDaysOut');
+  var sumCar = document.getElementById('sumCar');
+  var sumPlace = document.getElementById('sumPlace');
+  var sumDate = document.getElementById('sumDate');
+  var sumDays = document.getElementById('sumDays');
+  var sumExtrasRow = document.getElementById('sumExtrasRow');
+  var sumExtras = document.getElementById('sumExtras');
+  var sumSub = document.getElementById('sumSub');
+  var sumFee = document.getElementById('sumFee');
+  var sumFeeRow = document.getElementById('sumFeeRow');
+  var sumTotal = document.getElementById('sumTotal');
+  var btn = document.getElementById('calcConfirm');
+  var step4WaBtn = document.getElementById('step4WaBtn');
+  var waMsgPreview = document.getElementById('waMsgPreview');
+  var copyMsgBtn = document.getElementById('copyMsgBtn');
+  var perDay = document.getElementById('calcPerDay');
+
+  function fmt(n) {
+    return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  }
+  function frDate(v) {
+    if (!v) return 'à préciser';
+    var p = v.split('-');
+    return p[2] + '/' + p[1] + '/' + p[0];
+  }
+  function toISO(d) {
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function addDaysISO(iso, days) {
+    var p = iso.split('-');
+    var d = new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10));
+    d.setDate(d.getDate() + days);
+    return toISO(d);
+  }
+  function diffDaysISO(startIso, endIso) {
+    var p1 = startIso.split('-'), p2 = endIso.split('-');
+    var d1 = new Date(parseInt(p1[0], 10), parseInt(p1[1], 10) - 1, parseInt(p1[2], 10));
+    var d2 = new Date(parseInt(p2[0], 10), parseInt(p2[1], 10) - 1, parseInt(p2[2], 10));
+    var diff = Math.round((d2 - d1) / 86400000);
+    return diff >= 1 ? diff : 1;
+  }
+
+  function renderCarCards() {
+    if (!carCardsContainer) return;
+    carCardsContainer.innerHTML = '';
+    FLEET.forEach(function (car, idx) {
+      var active = carSel.selectedIndex === idx;
+      var card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'flex items-center gap-3 rounded-xl border-2 p-3 text-left transition ' +
+        (active ? 'border-accent-500 bg-accent-50/50 shadow-sm' : 'border-slate-200 bg-white hover:border-slate-300');
+      card.innerHTML = '<img src="' + car.img + '" alt="' + car.name + '" class="h-14 w-20 shrink-0 rounded-lg bg-slate-100 object-cover">' +
+        '<div class="min-w-0 flex-1">' +
+          '<p class="truncate font-display text-sm font-bold text-slate-900">' + car.name + '</p>' +
+          '<p class="text-xs text-slate-500">' + car.cat + '</p>' +
+          '<p class="mt-0.5 text-xs font-extrabold text-accent-700">' + fmt(car.price) + ' MAD/j</p>' +
+        '</div>' +
+        '<span class="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full border ' +
+        (active ? 'border-accent-500 bg-accent-500 text-white' : 'border-slate-300') + '">' +
+        (active ? '✓' : '') + '</span>';
+      card.addEventListener('click', function () {
+        carSel.selectedIndex = idx;
+        renderCarCards();
+        update();
+      });
+      carCardsContainer.appendChild(card);
+    });
+  }
+
+  function goToStep(step) {
+    currentStep = step;
+    for (var i = 1; i <= 4; i++) {
+      var panel = document.getElementById('stepPanel' + i);
+      if (panel) panel.classList.toggle('hidden', i !== step);
+    }
+    document.querySelectorAll('.step-pill').forEach(function (pill) {
+      var s = parseInt(pill.getAttribute('data-goto-step'), 10);
+      var badge = pill.querySelector('span:first-child');
+      var lbl = pill.querySelector('span:last-child');
+      if (s === step) {
+        pill.className = 'step-pill flex flex-col items-center gap-1.5 rounded-2xl border-2 border-accent-500 bg-accent-50/60 p-3 text-center transition';
+        if (badge) badge.className = 'inline-flex h-7 w-7 items-center justify-center rounded-full bg-brand-600 text-xs font-extrabold text-white';
+        if (lbl) lbl.className = 'text-xs font-bold text-slate-900';
+      } else if (s < step) {
+        pill.className = 'step-pill flex flex-col items-center gap-1.5 rounded-2xl border border-emerald-200 bg-emerald-50/40 p-3 text-center transition';
+        if (badge) badge.className = 'inline-flex h-7 w-7 items-center justify-center rounded-full bg-emerald-600 text-xs font-extrabold text-white';
+        if (lbl) lbl.className = 'text-xs font-semibold text-emerald-800';
+      } else {
+        pill.className = 'step-pill flex flex-col items-center gap-1.5 rounded-2xl border border-slate-200 bg-white p-3 text-center transition';
+        if (badge) badge.className = 'inline-flex h-7 w-7 items-center justify-center rounded-full bg-slate-200 text-xs font-extrabold text-slate-700';
+        if (lbl) lbl.className = 'text-xs font-semibold text-slate-600';
+      }
+    });
+  }
+
+  function update() {
+    var t = I18N[currentLang] || I18N.fr;
+    var car = FLEET[carSel.selectedIndex] || { name: 'À préciser', price: 0, price10: 0 };
+    var pl = PLACES[placeSel.selectedIndex] || { label: 'À préciser', fee: 0 };
+    var days = parseInt(daysInp.value, 10) || 1;
+    var isLong = days >= 10 && car.price10;
+    var unitPrice = isLong ? car.price10 : car.price;
+    var sub = days * unitPrice;
+    var total = sub + pl.fee;
+
+    if (longBanner) longBanner.classList.toggle('hidden', !isLong);
+    if (addressWrap) addressWrap.classList.toggle('hidden', placeSel.selectedIndex === 0);
+
+    var dayWord = days > 1 ? t.dayPlur : t.daySing;
+    daysOut.textContent = days + ' ' + dayWord;
+    if (perDay) perDay.textContent = fmt(unitPrice) + ' MAD/' + t.daySing;
+    sumCar.textContent = car.name;
+
+    var placeDisplay = pl.label;
+    var addrVal = addressInp ? addressInp.value.trim() : '';
+    if (addrVal && placeSel.selectedIndex > 0) {
+      placeDisplay += ' (' + addrVal + ')';
+    }
+    sumPlace.textContent = placeDisplay;
+
+    var timeVal = timeSel ? timeSel.value : '10:00';
+    var startStr = frDate(dateInp.value);
+    var endStr = endDateInp && endDateInp.value ? frDate(endDateInp.value) : frDate(addDaysISO(dateInp.value, days));
+    sumDate.textContent = startStr + ' (' + timeVal + ') → ' + endStr;
+    sumDays.textContent = days + ' ' + dayWord;
+
+    var selectedExtras = [];
+    document.querySelectorAll('.extra-chk:checked').forEach(function (chk) {
+      selectedExtras.push(chk.getAttribute('data-extra-name'));
+    });
+    if (selectedExtras.length > 0) {
+      sumExtrasRow.classList.remove('hidden');
+      sumExtrasRow.classList.add('flex');
+      sumExtras.textContent = selectedExtras.join(', ');
+    } else {
+      sumExtrasRow.classList.add('hidden');
+      sumExtrasRow.classList.remove('flex');
+    }
+
+    sumSub.textContent = fmt(sub) + ' MAD';
+    if (pl.fee > 0) {
+      sumFeeRow.classList.remove('hidden');
+      sumFeeRow.classList.add('flex');
+      sumFee.textContent = '+ ' + fmt(pl.fee) + ' MAD';
+    } else {
+      sumFeeRow.classList.add('hidden');
+      sumFeeRow.classList.remove('flex');
+    }
+    sumTotal.textContent = fmt(total) + ' MAD';
+
+    var custName = custNameInp ? custNameInp.value.trim() : '';
+    var custNote = custNoteInp ? custNoteInp.value.trim() : '';
+
+    var msg = 'Bonjour ' + AGENCY + ', je souhaite réserver :\n'
+      + (custName ? '• Client : ' + custName + '\n' : '')
+      + '• Véhicule : ' + car.name + ' (' + fmt(unitPrice) + ' MAD/jour' + (isLong ? ' — tarif 10j+' : '') + ')\n'
+      + '• Prise en charge : ' + placeDisplay + '\n'
+      + '• Départ : ' + startStr + ' à ' + timeVal + '\n'
+      + '• Retour : ' + endStr + ' (' + days + ' ' + (days > 1 ? 'jours' : 'jour') + ')\n'
+      + (selectedExtras.length ? '• Options : ' + selectedExtras.join(', ') + '\n' : '')
+      + (custNote ? '• Note : ' + custNote + '\n' : '')
+      + '• Total estimé : ' + fmt(total) + ' MAD ('
+      + fmt(sub) + ' MAD location'
+      + (pl.fee > 0 ? ' + ' + fmt(pl.fee) + ' MAD livraison' : '')
+      + ')\n'
+      + 'Merci !';
+
+    var waHref = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+    if (btn) btn.setAttribute('href', waHref);
+    if (step4WaBtn) step4WaBtn.setAttribute('href', waHref);
+    if (waMsgPreview) waMsgPreview.textContent = msg;
+  }
+
+  function setLang(lang) {
+    if (!I18N[lang]) return;
+    currentLang = lang;
+    var t = I18N[lang];
+    document.documentElement.lang = lang;
+    document.documentElement.dir = t.dir;
+
+    document.querySelectorAll('.lang-btn').forEach(function (b) {
+      var active = b.getAttribute('data-lang') === lang;
+      b.className = active
+        ? 'lang-btn rounded-lg bg-brand-600 px-2.5 py-1 text-white transition'
+        : 'lang-btn rounded-lg px-2.5 py-1 text-slate-600 transition hover:text-slate-900';
+    });
+
+    var map = {
+      hdrSub: t.hdrSub,
+      navFlotte: t.nav[0], navCalc: t.nav[1], navEtapes: t.nav[2], navAvantages: t.nav[3], navFaq: t.nav[4], navContact: t.nav[5],
+      mNavFlotte: t.nav[0], mNavCalc: t.nav[1], mNavEtapes: t.nav[2], mNavAvantages: t.nav[3], mNavFaq: t.nav[4], mNavContact: t.nav[5],
+      heroBadge: t.heroBadge, heroTitle: t.heroTitle, heroDesc: t.heroDesc,
+      heroPrimaryTxt: t.heroPrimary, heroSecondaryTxt: t.heroSecondary,
+      heroFromLbl: t.from, heroCardFrom: t.from,
+      heroPill1: t.pill1, heroPill2: t.pill2,
+      stat1: t.stats[0], stat2: t.stats[1], stat3: t.stats[2], stat4: t.stats[3],
+      fleetEyebrow: t.fleetEyebrow, fleetTitle: t.fleetTitle, fleetSub: t.fleetSub,
+      calcEyebrow: t.calcEyebrow, calcTitle: t.calcTitle, calcSub: t.calcSub,
+      stpLbl1: t.steps[0], stpLbl2: t.steps[1], stpLbl3: t.steps[2], stpLbl4: t.steps[3],
+      s1Heading: t.s1Heading, s1Hint: t.s1Hint,
+      s2Heading: t.s2Heading, s2Hint: t.s2Hint,
+      s3Heading: t.s3Heading, s3Hint: t.s3Hint,
+      s4Heading: t.s4Heading, s4Hint: t.s4Hint,
+      sumTitle: t.sumTitle, sumSubtitle: t.sumSubtitle,
+      calcConfirmTxt: t.confirmWa
+    };
+    Object.keys(map).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.textContent = map[id];
+    });
+    document.querySelectorAll('.book-btn span').forEach(function (s) { s.textContent = t.chooseBtn; });
+    document.querySelectorAll('.call-btn span').forEach(function (s) { s.textContent = t.callBtn; });
+    if (step4WaBtn) {
+      var sp = step4WaBtn.querySelector('span');
+      if (sp) sp.textContent = t.sendWa;
+    }
+    update();
+  }
+
+  var today = toISO(new Date());
+  if (!dateInp.value) dateInp.value = today;
+  dateInp.min = today;
+  if (endDateInp && !endDateInp.value) {
+    endDateInp.value = addDaysISO(dateInp.value, parseInt(daysInp.value, 10) || 3);
+    endDateInp.min = addDaysISO(dateInp.value, 1);
+  }
+
+  dateInp.addEventListener('change', function () {
+    if (!dateInp.value) dateInp.value = today;
+    var d = parseInt(daysInp.value, 10) || 3;
+    if (endDateInp) {
+      endDateInp.min = addDaysISO(dateInp.value, 1);
+      endDateInp.value = addDaysISO(dateInp.value, d);
+    }
+    update();
+  });
+
+  if (endDateInp) {
+    endDateInp.addEventListener('change', function () {
+      if (endDateInp.value && dateInp.value) {
+        var diff = diffDaysISO(dateInp.value, endDateInp.value);
+        if (diff > 30) diff = 30;
+        daysInp.value = diff;
+      }
+      update();
+    });
+  }
+
+  daysInp.addEventListener('input', function () {
+    var d = parseInt(daysInp.value, 10) || 1;
+    if (endDateInp && dateInp.value) {
+      endDateInp.value = addDaysISO(dateInp.value, d);
+    }
+    update();
+  });
+
+  [carSel, placeSel, timeSel, addressInp, custNameInp, custNoteInp].forEach(function (el) {
+    if (!el) return;
+    el.addEventListener('input', update);
+    el.addEventListener('change', update);
+  });
+
+  document.querySelectorAll('.extra-chk').forEach(function (chk) {
+    chk.addEventListener('change', update);
+  });
+
+  document.querySelectorAll('[data-goto-step]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var st = parseInt(b.getAttribute('data-goto-step'), 10);
+      if (!isNaN(st)) goToStep(st);
+    });
+  });
+
+  document.querySelectorAll('[data-book-car]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var idx = parseInt(b.getAttribute('data-book-car'), 10);
+      if (!isNaN(idx) && carSel.options[idx]) carSel.selectedIndex = idx;
+      renderCarCards();
+      update();
+      goToStep(2);
+      var sec = document.getElementById('calculateur');
+      if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      setLang(b.getAttribute('data-lang'));
+    });
+  });
+
+  if (copyMsgBtn && waMsgPreview) {
+    copyMsgBtn.addEventListener('click', function () {
+      var t = I18N[currentLang] || I18N.fr;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(waMsgPreview.textContent).then(function () {
+          copyMsgBtn.textContent = t.copied;
+          setTimeout(function () { copyMsgBtn.textContent = t.copy; }, 1800);
+        });
+      }
+    });
+  }
+
+  renderCarCards();
+  goToStep(1);
+  update();
+})();
+</script>
+</body>
+</html>
